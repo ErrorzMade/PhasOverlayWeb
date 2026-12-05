@@ -44,7 +44,9 @@ Behaviour, palette and layout are ported from the desktop application,
 - Screenshots under `assets/screenshots/` are captures of the desktop application
   running over Phasmophobia. Game imagery within them remains the property of
   Kinetic Games.
-- Cursed possession icons under `assets/cursed/` are Flaticon free icons, used under the
+- Solid cursed possession icons under `assets/cursed/solid/`, the default set, are drawn by qzxotc.
+  The same credit is shown beneath the map key.
+- Tinted cursed possession icons under `assets/cursed/` are Flaticon free icons, used under the
   Flaticon free licence with attribution. The same credit is shown beneath the map key.
   - Ouija Board: [Ouija](https://www.flaticon.com/free-icon/ouija_10490571) by [Magnific](https://www.flaticon.com/authors/magnific)
   - Tarot Cards: [Tarot](https://www.flaticon.com/free-icon/tarot_4822139) by [smashingstocks](https://www.flaticon.com/authors/smashingstocks)

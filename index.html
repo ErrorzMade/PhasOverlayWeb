@@ -3805,6 +3805,13 @@ try { Themes.init(); } catch (e) { /* a broken theme must never stop the tracker
               policy</a>. Your username is saved in this browser and shared with the room. The
               shared board is stored until the room expires.
             </p>
+            <p>
+              Visits are counted with GoatCounter, without cookies. It keeps totals for things like browser,
+              country and referring site. Your IP address is held in memory for up to 8 hours to avoid
+              counting you twice, and is never stored. See their
+              <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">privacy
+              policy</a>.
+            </p>
           </section>
 
           <div class="ab-foot">
@@ -10862,6 +10869,31 @@ Tour.firstRun();
 
 ThemeUI.wire();
 Themes.refreshRemote();
+</script>
+<script id="visit-count">
+if (location.hostname === 'phasoverlay.xyz') {
+  window.goatcounter = {
+    no_onload:true, no_events:true, path:'/', title:'PhasOverlay',
+    referrer:() => document.referrer.startsWith(location.origin) ? '' : document.referrer
+  };
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.dataset.goatcounter = 'https://errorzmade.goatcounter.com/count';
+  tag.src = 'https://gc.zgo.at/count.js';
+  tag.onload = () => {
+    // count.js sends the query string, which holds the room code.
+    const getData = goatcounter.get_data;
+    goatcounter.get_data = vars => ({ ...getData(vars), q:'' });
+    const count = () => {
+      if (document.visibilityState !== 'visible') return;
+      document.removeEventListener('visibilitychange', count);
+      goatcounter.count();
+    };
+    document.addEventListener('visibilitychange', count);
+    count();
+  };
+  document.body.appendChild(tag);
+}
 </script>
 </body>
 </html>

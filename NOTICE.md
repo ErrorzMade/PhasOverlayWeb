@@ -3,6 +3,9 @@
 PhasOverlay Web
 Copyright (C) 2026 ErrorzMade
 
+The licence below covers the source code. It does not cover the artwork listed under
+[Artwork not covered by the AGPL](#artwork-not-covered-by-the-agpl).
+
 This program is free software: you can redistribute it and/or modify it under the
 terms of the GNU Affero General Public License as published by the Free Software
 Foundation, either version 3 of the License, or (at your option) any later version.
@@ -13,6 +16,20 @@ PARTICULAR PURPOSE. See the [GNU Affero General Public License](LICENSE) for mor
 details.
 
 ---
+
+## Artwork not covered by the AGPL
+
+The following artwork is **not** licensed under the AGPL. All rights reserved.
+
+- **Map floor plans** under `assets/maps/Images/Plans/`, drawn by hand for PhasOverlay.
+  Copyright (C) 2026 ErrorzMade. This covers the drawings themselves. Phasmophobia's own
+  map layouts belong to Kinetic Games.
+- **Solid cursed possession icons** under `assets/cursed/solid/`, made for PhasOverlay by
+  qzxotc and used with permission.
+
+You may not copy, modify, redistribute or use this artwork in another project without
+written permission. If you share or host your own version of PhasOverlay Web, remove or
+replace it.
 
 ## Not affiliated with Kinetic Games
 
@@ -44,7 +61,11 @@ Behaviour, palette and layout are ported from the desktop application,
 - Screenshots under `assets/screenshots/` are captures of the desktop application
   running over Phasmophobia. Game imagery within them remains the property of
   Kinetic Games.
-- Solid cursed possession icons under `assets/cursed/solid/`, the default set, are drawn by qzxotc.
+- Map exterior shots and possession photos under `assets/maps/Images/MapOverview/` and
+  `assets/maps/Images/Cursed/` are captures of Phasmophobia. Game imagery within them
+  remains the property of Kinetic Games.
+- Solid cursed possession icons under `assets/cursed/solid/`, the default set, are drawn by qzxotc
+  and are not covered by the AGPL (see above).
   The same credit is shown beneath the map key.
 - Tinted cursed possession icons under `assets/cursed/` are Flaticon free icons, used under the
   Flaticon free licence with attribution. The same credit is shown beneath the map key.

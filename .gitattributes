@@ -10,7 +10,5 @@ CNAME text eol=lf
 *.webp binary
 *.mp3  binary
 
-# Generated map bundle, stored byte for byte. Normalising maps.json would rewrite the
-# bytes that assets/maps/manifest.json has already hashed, leaving a manifest that lies.
-# The data repo pins maps/** for the same reason.
+# manifest.json holds a hash of each file, so line endings must not change.
 assets/maps/** -text

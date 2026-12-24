@@ -1,4 +1,4 @@
-# Build / dependency output
+# Build output
 node_modules/
 dist/
 build/
@@ -16,7 +16,7 @@ worker/
 .idea/
 *.code-workspace
 
-# OS cruft
+# OS files
 Thumbs.db
 ehthumbs.db
 Desktop.ini
@@ -35,14 +35,12 @@ npm-debug.log*
 *.orig
 *~
 
-# Source images kept locally, not shipped
+# Source images
 assets/**/*.psd
 assets/**/*.xcf
 assets/screenshots/*.png
 
-# Local notes. Working notes and design records stay on disk: the published repo is the site,
-# not the notebook. LICENSE and NOTICE.md are the exceptions, they are the licence and the
-# attribution the build is required to carry.
+# Local notes
 DELETE-BEFORE-PUSH*
 notes/
 scratch/
@@ -51,7 +49,7 @@ MAPS.md
 *-spec.md
 *-notes.md
 
-# Local tooling and test harnesses. They generate what ships; they are not what ships.
+# Local tools
 tools/
 *.local
 *.local.*
